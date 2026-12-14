@@ -1,0 +1,1468 @@
+{
+  "metadata": {
+    "time_window_met": "at_service_start",
+    "cost_components": {
+      "travel_time": 1,
+      "total_tardiness": "HARD",
+      "total_waiting_time": 5,
+      "total_extra_time": 10,
+      "max_idle_time": 5,
+      "caregiver_preferences": 10,
+      "optional_patients": 100,
+      "missed_lunch_break": 2
+    },
+    "name": "gen-hamilton-csd-3525005-mixture-p25-s6-c4-seed300",
+    "origin": "generated",
+    "horizon": 1000,
+    "generator_info": {
+      "city": "Hamilton",
+      "radius": 20.0,
+      "patients": 25,
+      "departing_points": 1,
+      "arrival_points": 0,
+      "arrival_point_type": "same_as_departure",
+      "sync_rates": [
+        0.7,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "incompatibility": 0.05,
+      "service_classes": [
+        3,
+        3
+      ],
+      "optional_rate": 0.0,
+      "double_time_window_rate": 0.0,
+      "preferred_caregiver_rate": 0.0,
+      "no_intersect_administrative": true,
+      "patient_config": {
+        "time_windows": [
+          60
+        ],
+        "treatment_durations": [
+          15,
+          30,
+          45,
+          60
+        ],
+        "treatment_duration_biases": [
+          0.35,
+          0.35,
+          0.2,
+          0.1
+        ],
+        "sequential_distances": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "time_window_granularity": 15
+      },
+      "caregiver_config": {
+        "shift_durations": [
+          480,
+          540,
+          600,
+          600
+        ],
+        "shift_granularity": 30
+      },
+      "random_seed": 300
+    },
+    "design_metrics": {
+      "clark_evans": 0.6327123906365065,
+      "mean_tw_width": 120.0,
+      "tw_slack": 0.2,
+      "capacity_ratio": 0.4166666666666667,
+      "frame_area_km2": 1084.698465976795,
+      "sampling_rule": "mixture",
+      "tightness": null
+    }
+  },
+  "distances": [
+    [
+      0,
+      9,
+      16,
+      15,
+      11,
+      11,
+      10,
+      8,
+      10,
+      8,
+      9,
+      9,
+      8,
+      30,
+      30,
+      17,
+      48,
+      46,
+      18,
+      25,
+      14,
+      41,
+      16,
+      27,
+      25,
+      27
+    ],
+    [
+      9,
+      0,
+      8,
+      7,
+      4,
+      4,
+      16,
+      15,
+      15,
+      13,
+      15,
+      15,
+      13,
+      22,
+      22,
+      18,
+      41,
+      42,
+      16,
+      17,
+      13,
+      33,
+      13,
+      19,
+      23,
+      20
+    ],
+    [
+      16,
+      9,
+      0,
+      3,
+      8,
+      7,
+      23,
+      22,
+      22,
+      20,
+      22,
+      22,
+      20,
+      24,
+      21,
+      19,
+      42,
+      42,
+      17,
+      19,
+      13,
+      34,
+      14,
+      21,
+      24,
+      21
+    ],
+    [
+      15,
+      7,
+      3,
+      0,
+      6,
+      5,
+      20,
+      19,
+      20,
+      18,
+      20,
+      20,
+      17,
+      22,
+      19,
+      16,
+      40,
+      40,
+      14,
+      17,
+      11,
+      33,
+      12,
+      19,
+      21,
+      19
+    ],
+    [
+      11,
+      5,
+      8,
+      6,
+      0,
+      3,
+      17,
+      16,
+      16,
+      14,
+      16,
+      16,
+      14,
+      21,
+      20,
+      16,
+      39,
+      40,
+      13,
+      16,
+      10,
+      32,
+      11,
+      18,
+      20,
+      18
+    ],
+    [
+      11,
+      4,
+      7,
+      6,
+      3,
+      0,
+      18,
+      17,
+      18,
+      15,
+      18,
+      18,
+      15,
+      21,
+      20,
+      16,
+      39,
+      40,
+      14,
+      16,
+      11,
+      31,
+      12,
+      18,
+      21,
+      18
+    ],
+    [
+      10,
+      16,
+      22,
+      20,
+      16,
+      18,
+      0,
+      5,
+      2,
+      7,
+      3,
+      4,
+      6,
+      34,
+      34,
+      15,
+      53,
+      47,
+      19,
+      29,
+      15,
+      45,
+      17,
+      31,
+      27,
+      32
+    ],
+    [
+      8,
+      15,
+      22,
+      19,
+      16,
+      17,
+      5,
+      0,
+      4,
+      5,
+      4,
+      4,
+      5,
+      34,
+      33,
+      14,
+      52,
+      46,
+      18,
+      28,
+      15,
+      44,
+      16,
+      31,
+      26,
+      31
+    ],
+    [
+      10,
+      16,
+      22,
+      20,
+      16,
+      17,
+      2,
+      4,
+      0,
+      7,
+      2,
+      3,
+      5,
+      34,
+      34,
+      14,
+      52,
+      47,
+      19,
+      29,
+      15,
+      45,
+      17,
+      31,
+      26,
+      31
+    ],
+    [
+      8,
+      13,
+      20,
+      18,
+      14,
+      15,
+      7,
+      5,
+      7,
+      0,
+      6,
+      6,
+      2,
+      32,
+      32,
+      12,
+      50,
+      45,
+      17,
+      27,
+      13,
+      43,
+      15,
+      29,
+      24,
+      29
+    ],
+    [
+      9,
+      16,
+      22,
+      20,
+      16,
+      17,
+      3,
+      4,
+      2,
+      6,
+      0,
+      2,
+      5,
+      34,
+      34,
+      13,
+      52,
+      47,
+      19,
+      29,
+      15,
+      45,
+      17,
+      31,
+      26,
+      31
+    ],
+    [
+      9,
+      16,
+      22,
+      20,
+      16,
+      17,
+      4,
+      3,
+      3,
+      6,
+      2,
+      0,
+      4,
+      34,
+      34,
+      13,
+      52,
+      47,
+      19,
+      29,
+      15,
+      45,
+      17,
+      31,
+      26,
+      31
+    ],
+    [
+      8,
+      13,
+      20,
+      17,
+      14,
+      15,
+      6,
+      5,
+      5,
+      2,
+      5,
+      5,
+      0,
+      32,
+      31,
+      12,
+      50,
+      44,
+      16,
+      26,
+      13,
+      42,
+      14,
+      29,
+      24,
+      29
+    ],
+    [
+      30,
+      22,
+      23,
+      22,
+      21,
+      20,
+      35,
+      34,
+      34,
+      32,
+      34,
+      34,
+      32,
+      0,
+      20,
+      31,
+      28,
+      33,
+      29,
+      12,
+      25,
+      20,
+      26,
+      11,
+      28,
+      14
+    ],
+    [
+      29,
+      21,
+      21,
+      19,
+      20,
+      19,
+      33,
+      33,
+      33,
+      31,
+      33,
+      33,
+      31,
+      19,
+      0,
+      29,
+      34,
+      26,
+      21,
+      16,
+      21,
+      26,
+      24,
+      16,
+      15,
+      9
+    ],
+    [
+      17,
+      17,
+      18,
+      16,
+      15,
+      15,
+      15,
+      14,
+      14,
+      12,
+      13,
+      13,
+      12,
+      30,
+      29,
+      0,
+      48,
+      38,
+      11,
+      25,
+      7,
+      41,
+      9,
+      27,
+      18,
+      28
+    ],
+    [
+      48,
+      40,
+      41,
+      40,
+      39,
+      38,
+      53,
+      52,
+      53,
+      50,
+      53,
+      52,
+      50,
+      28,
+      34,
+      48,
+      0,
+      30,
+      45,
+      30,
+      43,
+      13,
+      43,
+      29,
+      34,
+      32
+    ],
+    [
+      45,
+      41,
+      42,
+      40,
+      40,
+      39,
+      46,
+      45,
+      46,
+      44,
+      46,
+      46,
+      43,
+      33,
+      26,
+      38,
+      30,
+      0,
+      35,
+      32,
+      38,
+      31,
+      33,
+      32,
+      24,
+      28
+    ],
+    [
+      18,
+      16,
+      17,
+      15,
+      14,
+      14,
+      19,
+      18,
+      18,
+      16,
+      18,
+      18,
+      16,
+      30,
+      21,
+      11,
+      44,
+      34,
+      0,
+      24,
+      5,
+      40,
+      6,
+      27,
+      14,
+      25
+    ],
+    [
+      24,
+      16,
+      18,
+      16,
+      16,
+      15,
+      29,
+      29,
+      29,
+      27,
+      29,
+      29,
+      26,
+      11,
+      17,
+      26,
+      30,
+      32,
+      24,
+      0,
+      20,
+      22,
+      21,
+      8,
+      25,
+      11
+    ],
+    [
+      14,
+      13,
+      14,
+      12,
+      11,
+      12,
+      15,
+      14,
+      14,
+      12,
+      14,
+      14,
+      12,
+      27,
+      22,
+      8,
+      45,
+      37,
+      5,
+      21,
+      0,
+      37,
+      8,
+      24,
+      17,
+      24
+    ],
+    [
+      40,
+      32,
+      34,
+      32,
+      31,
+      30,
+      45,
+      44,
+      45,
+      43,
+      45,
+      45,
+      42,
+      20,
+      26,
+      41,
+      13,
+      31,
+      39,
+      22,
+      36,
+      0,
+      37,
+      21,
+      34,
+      24
+    ],
+    [
+      16,
+      13,
+      14,
+      12,
+      11,
+      12,
+      16,
+      15,
+      16,
+      14,
+      16,
+      16,
+      13,
+      27,
+      26,
+      5,
+      44,
+      35,
+      8,
+      21,
+      8,
+      37,
+      0,
+      24,
+      15,
+      24
+    ],
+    [
+      26,
+      19,
+      20,
+      19,
+      18,
+      17,
+      32,
+      31,
+      31,
+      29,
+      31,
+      31,
+      29,
+      10,
+      16,
+      28,
+      29,
+      32,
+      26,
+      8,
+      22,
+      21,
+      23,
+      0,
+      25,
+      11
+    ],
+    [
+      25,
+      23,
+      24,
+      22,
+      21,
+      22,
+      26,
+      25,
+      26,
+      24,
+      26,
+      26,
+      23,
+      28,
+      15,
+      18,
+      34,
+      25,
+      15,
+      25,
+      18,
+      35,
+      13,
+      25,
+      0,
+      17
+    ],
+    [
+      27,
+      19,
+      20,
+      19,
+      18,
+      17,
+      32,
+      31,
+      32,
+      29,
+      32,
+      31,
+      29,
+      14,
+      9,
+      28,
+      32,
+      28,
+      25,
+      11,
+      22,
+      25,
+      23,
+      11,
+      17,
+      0
+    ]
+  ],
+  "terminal_points": [
+    {
+      "id": "d0",
+      "distance_matrix_index": 0,
+      "location": [
+        -79.85390787295812,
+        43.22917897468331
+      ]
+    }
+  ],
+  "caregivers": [
+    {
+      "id": "c1",
+      "abilities": [
+        "s5",
+        "s3",
+        "s4"
+      ],
+      "departing_point": "d0",
+      "arrival_point": "d0",
+      "working_shift": {
+        "start": 0,
+        "end": 600
+      }
+    },
+    {
+      "id": "c2",
+      "abilities": [
+        "s0",
+        "s2",
+        "s1"
+      ],
+      "departing_point": "d0",
+      "arrival_point": "d0",
+      "working_shift": {
+        "start": 0,
+        "end": 480
+      }
+    },
+    {
+      "id": "c3",
+      "abilities": [
+        "s2",
+        "s1",
+        "s0"
+      ],
+      "departing_point": "d0",
+      "arrival_point": "d0",
+      "working_shift": {
+        "start": 0,
+        "end": 480
+      }
+    },
+    {
+      "id": "c4",
+      "abilities": [
+        "s2",
+        "s1"
+      ],
+      "departing_point": "d0",
+      "arrival_point": "d0",
+      "working_shift": {
+        "start": 0,
+        "end": 600
+      }
+    }
+  ],
+  "patients": [
+    {
+      "id": "p0",
+      "required_services": [
+        {
+          "service": "s3",
+          "duration": 45
+        }
+      ],
+      "distance_matrix_index": 1,
+      "time_windows": [
+        {
+          "start": 0,
+          "end": 120
+        }
+      ],
+      "location": [
+        -79.87497162636339,
+        43.25310643223967
+      ]
+    },
+    {
+      "id": "p1",
+      "required_services": [
+        {
+          "service": "s1",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 2,
+      "time_windows": [
+        {
+          "start": 90,
+          "end": 210
+        }
+      ],
+      "location": [
+        -79.8969366281496,
+        43.27464694049639
+      ]
+    },
+    {
+      "id": "p2",
+      "required_services": [
+        {
+          "service": "s0",
+          "duration": 45
+        }
+      ],
+      "distance_matrix_index": 3,
+      "time_windows": [
+        {
+          "start": 390,
+          "end": 510
+        }
+      ],
+      "location": [
+        -79.89790260807892,
+        43.26825928317424
+      ]
+    },
+    {
+      "id": "p3",
+      "required_services": [
+        {
+          "service": "s2",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 4,
+      "time_windows": [
+        {
+          "start": 195,
+          "end": 315
+        }
+      ],
+      "location": [
+        -79.88991607335954,
+        43.24940639435808
+      ]
+    },
+    {
+      "id": "p4",
+      "required_services": [
+        {
+          "service": "s2",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 5,
+      "time_windows": [
+        {
+          "start": 105,
+          "end": 225
+        }
+      ],
+      "location": [
+        -79.88871954485629,
+        43.25430337791302
+      ]
+    },
+    {
+      "id": "p5",
+      "required_services": [
+        {
+          "service": "s4",
+          "duration": 15
+        },
+        {
+          "service": "s1",
+          "duration": 45
+        }
+      ],
+      "distance_matrix_index": 6,
+      "time_windows": [
+        {
+          "start": 90,
+          "end": 210
+        }
+      ],
+      "location": [
+        -79.8478361177599,
+        43.19338861647809
+      ],
+      "synchronization": {
+        "type": "sequential",
+        "distance": {
+          "min": 0,
+          "max": 15
+        }
+      }
+    },
+    {
+      "id": "p6",
+      "required_services": [
+        {
+          "service": "s5",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 7,
+      "time_windows": [
+        {
+          "start": 375,
+          "end": 495
+        }
+      ],
+      "location": [
+        -79.86083465616683,
+        43.196908331821504
+      ]
+    },
+    {
+      "id": "p7",
+      "required_services": [
+        {
+          "service": "s2",
+          "duration": 60
+        }
+      ],
+      "distance_matrix_index": 8,
+      "time_windows": [
+        {
+          "start": 315,
+          "end": 435
+        }
+      ],
+      "location": [
+        -79.84947414031558,
+        43.19084288010611
+      ]
+    },
+    {
+      "id": "p8",
+      "required_services": [
+        {
+          "service": "s3",
+          "duration": 45
+        },
+        {
+          "service": "s2",
+          "duration": 45
+        }
+      ],
+      "distance_matrix_index": 9,
+      "time_windows": [
+        {
+          "start": 210,
+          "end": 330
+        }
+      ],
+      "location": [
+        -79.87286575570286,
+        43.20487605114784
+      ],
+      "synchronization": {
+        "type": "simultaneous"
+      }
+    },
+    {
+      "id": "p9",
+      "required_services": [
+        {
+          "service": "s3",
+          "duration": 15
+        },
+        {
+          "service": "s0",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 10,
+      "time_windows": [
+        {
+          "start": 465,
+          "end": 585
+        }
+      ],
+      "location": [
+        -79.85578400508754,
+        43.19142699102634
+      ],
+      "synchronization": {
+        "type": "simultaneous"
+      }
+    },
+    {
+      "id": "p10",
+      "required_services": [
+        {
+          "service": "s0",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 11,
+      "time_windows": [
+        {
+          "start": 195,
+          "end": 315
+        }
+      ],
+      "location": [
+        -79.85877487649317,
+        43.19582347922819
+      ]
+    },
+    {
+      "id": "p11",
+      "required_services": [
+        {
+          "service": "s4",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 12,
+      "time_windows": [
+        {
+          "start": 135,
+          "end": 255
+        }
+      ],
+      "location": [
+        -79.87301773767267,
+        43.20119477800326
+      ]
+    },
+    {
+      "id": "p12",
+      "required_services": [
+        {
+          "service": "s3",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 13,
+      "time_windows": [
+        {
+          "start": 375,
+          "end": 495
+        }
+      ],
+      "location": [
+        -79.98792420590955,
+        43.356923384805235
+      ]
+    },
+    {
+      "id": "p13",
+      "required_services": [
+        {
+          "service": "s2",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 14,
+      "time_windows": [
+        {
+          "start": 45,
+          "end": 165
+        }
+      ],
+      "location": [
+        -80.0012185284519,
+        43.284359496438974
+      ]
+    },
+    {
+      "id": "p14",
+      "required_services": [
+        {
+          "service": "s3",
+          "duration": 30
+        },
+        {
+          "service": "s1",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 15,
+      "time_windows": [
+        {
+          "start": 60,
+          "end": 180
+        }
+      ],
+      "location": [
+        -79.94275448370459,
+        43.19624349124724
+      ],
+      "synchronization": {
+        "type": "independent"
+      }
+    },
+    {
+      "id": "p15",
+      "required_services": [
+        {
+          "service": "s0",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 16,
+      "time_windows": [
+        {
+          "start": 105,
+          "end": 225
+        }
+      ],
+      "location": [
+        -80.1198525394465,
+        43.3975022309864
+      ]
+    },
+    {
+      "id": "p16",
+      "required_services": [
+        {
+          "service": "s3",
+          "duration": 45
+        },
+        {
+          "service": "s0",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 17,
+      "time_windows": [
+        {
+          "start": 60,
+          "end": 180
+        }
+      ],
+      "location": [
+        -80.18312442335343,
+        43.30978385201319
+      ],
+      "synchronization": {
+        "type": "sequential",
+        "distance": {
+          "min": 75,
+          "max": 75
+        }
+      }
+    },
+    {
+      "id": "p17",
+      "required_services": [
+        {
+          "service": "s0",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 18,
+      "time_windows": [
+        {
+          "start": 120,
+          "end": 240
+        }
+      ],
+      "location": [
+        -79.98948367028757,
+        43.22091713304703
+      ]
+    },
+    {
+      "id": "p18",
+      "required_services": [
+        {
+          "service": "s2",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 19,
+      "time_windows": [
+        {
+          "start": 225,
+          "end": 345
+        }
+      ],
+      "location": [
+        -79.93947881015106,
+        43.345682480129504
+      ]
+    },
+    {
+      "id": "p19",
+      "required_services": [
+        {
+          "service": "s5",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 20,
+      "time_windows": [
+        {
+          "start": 240,
+          "end": 360
+        }
+      ],
+      "location": [
+        -79.96366361797531,
+        43.22282408126688
+      ]
+    },
+    {
+      "id": "p20",
+      "required_services": [
+        {
+          "service": "s5",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 21,
+      "time_windows": [
+        {
+          "start": 315,
+          "end": 435
+        }
+      ],
+      "location": [
+        -80.08753480812948,
+        43.397767052290256
+      ]
+    },
+    {
+      "id": "p21",
+      "required_services": [
+        {
+          "service": "s1",
+          "duration": 15
+        },
+        {
+          "service": "s4",
+          "duration": 60
+        }
+      ],
+      "distance_matrix_index": 22,
+      "time_windows": [
+        {
+          "start": 360,
+          "end": 480
+        }
+      ],
+      "location": [
+        -79.96871518564939,
+        43.199383955527104
+      ],
+      "synchronization": {
+        "type": "independent"
+      }
+    },
+    {
+      "id": "p22",
+      "required_services": [
+        {
+          "service": "s3",
+          "duration": 15
+        }
+      ],
+      "distance_matrix_index": 23,
+      "time_windows": [
+        {
+          "start": 405,
+          "end": 525
+        }
+      ],
+      "location": [
+        -79.95687338092614,
+        43.35539257727273
+      ]
+    },
+    {
+      "id": "p23",
+      "required_services": [
+        {
+          "service": "s4",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 24,
+      "time_windows": [
+        {
+          "start": 270,
+          "end": 390
+        }
+      ],
+      "location": [
+        -80.07388252244111,
+        43.25062339510534
+      ]
+    },
+    {
+      "id": "p24",
+      "required_services": [
+        {
+          "service": "s3",
+          "duration": 30
+        }
+      ],
+      "distance_matrix_index": 25,
+      "time_windows": [
+        {
+          "start": 165,
+          "end": 285
+        }
+      ],
+      "location": [
+        -79.98478129957375,
+        43.322687882679105
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "s0",
+      "type": "t0",
+      "default_duration": 30
+    },
+    {
+      "id": "s1",
+      "type": "t0",
+      "default_duration": 15
+    },
+    {
+      "id": "s2",
+      "type": "t0",
+      "default_duration": 30
+    },
+    {
+      "id": "s3",
+      "type": "t1",
+      "default_duration": 45
+    },
+    {
+      "id": "s4",
+      "type": "t1",
+      "default_duration": 15
+    },
+    {
+      "id": "s5",
+      "type": "t1",
+      "default_duration": 30
+    }
+  ]
+}
